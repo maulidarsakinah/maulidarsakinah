@@ -1,7 +1,7 @@
 
 <div align="center">
 
-### ✿ UI/UX Designer & Developer
+### ✿ UI/UX Designer & Developer ✿
 
 *Designing with creativity, developing with purpose.*
 
@@ -70,6 +70,6 @@ I'm passionate about creating digital experiences by combining thoughtful design
 
 <br/>
 
-*With love, Daisy & Lily.*
+*✿ With love, Daisy & Lily ✿*
 
 </div>
