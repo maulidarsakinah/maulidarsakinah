@@ -1,7 +1,15 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=FAF6EA&height=170&section=header&text=Maulidar%20Rohmatus%20Sakinah&fontSize=30&fontColor=B98291&fontAlignY=50&animation=fadeIn" width="100%"/>
+<table>
+<tr>
+<td align="center" bgcolor="#FAF6EA">
+
+<h2>♡ Maulidar Rohmatus Sakinah ♡</h2>
+
+</td>
+</tr>
+</table>
 
 ### ✿ UI/UX Designer & Developer ✿
 
@@ -72,6 +80,6 @@ I'm passionate about creating digital experiences by combining thoughtful design
 
 <br/>
 
-*✿ With love, Daisy & Lily ✿*
+*With love, Daisy & Lily*
 
 </div>
