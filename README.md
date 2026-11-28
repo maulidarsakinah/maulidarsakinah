@@ -1,4 +1,4 @@
-
+```html
 <div align="center">
 
 <img src="https://img.shields.io/badge/Maulidar%20Rohmatus%20Sakinah-F7DDE3?style=for-the-badge&labelColor=F7DDE3&color=F7DDE3&labelFontSize=100" />
@@ -10,7 +10,6 @@
 [![GitHub](https://img.shields.io/badge/GitHub-maulidarsakinah-C78FA3?style=flat-square&logo=github&logoColor=white)](https://github.com/maulidarsakinah)
 
 </div>
-
 
 ---
 
@@ -70,9 +69,12 @@ I'm passionate about creating digital experiences by combining thoughtful design
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-Visit%20My%20Profile-E8B4B8?style=for-the-badge&logo=github&logoColor=white)](https://github.com/maulidarsakinah)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-C78FA3?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maulidarsakinah/)
+[![Email](https://img.shields.io/badge/Email-Say%20Hello-F2DFA7?style=for-the-badge&logo=gmail&logoColor=8F7882)](mailto:maulidarsakinah20@gmail.com)
 
 <br/>
 
 *With love, Daisy & Lily*
 
 </div>
+```
