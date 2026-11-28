@@ -92,6 +92,6 @@ I'm passionate about creating digital experiences by combining thoughtful design
 
 <br/>
 
-*Creativity meets technology.*
+*With love, Daisy & Lily.*
 
 </div>
