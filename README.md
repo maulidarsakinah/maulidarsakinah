@@ -7,7 +7,7 @@
 
 *Designing with creativity, developing with purpose*
 
-[![GitHub](https://img.shields.io/badge/GitHub-maulidarsakinah-BAB7B2?style=flat-square&logo=github&logoColor=white)](https://github.com/maulidarsakinah)
+[![GitHub](https://img.shields.io/badge/GitHub-maulidarsakinah-DEDEDA?style=flat-square&logo=github&logoColor=000000)](https://github.com/maulidarsakinah)
 
 </div>
 
@@ -31,24 +31,24 @@ I'm passionate about creating digital experiences by combining thoughtful design
 
 **Design Tools**
 
-![Figma](https://img.shields.io/badge/Figma-FFE5E5?style=flat-square&logo=figma&logoColor=BAB7B2)
-![Canva](https://img.shields.io/badge/Canva-FAF6EA?style=flat-square&logo=canva&logoColor=BAB7B2)
+![Figma](https://img.shields.io/badge/Figma-FFE5E5?style=flat-square&logo=figma&logoColor=000000)
+![Canva](https://img.shields.io/badge/Canva-FAF6EA?style=flat-square&logo=canva&logoColor=000000)
 
 **Programming Languages**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-FAF6EA?style=flat-square&logo=javascript&logoColor=BAB7B2)
-![Java](https://img.shields.io/badge/Java-FFE5E5?style=flat-square&logo=openjdk&logoColor=BAB7B2)
-![Kotlin](https://img.shields.io/badge/Kotlin-BAB7B2?style=flat-square&logo=kotlin&logoColor=white)
-![Python](https://img.shields.io/badge/Python-FAF6EA?style=flat-square&logo=python&logoColor=BAB7B2)
-![HTML5](https://img.shields.io/badge/HTML5-FFE5E5?style=flat-square&logo=html5&logoColor=BAB7B2)
-![CSS3](https://img.shields.io/badge/CSS3-BAB7B2?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-FFE5E5?style=flat-square&logo=javascript&logoColor=000000)
+![Java](https://img.shields.io/badge/Java-DEDEDA?style=flat-square&logo=openjdk&logoColor=000000)
+![Kotlin](https://img.shields.io/badge/Kotlin-FAF6EA?style=flat-square&logo=kotlin&logoColor=000000)
+![Python](https://img.shields.io/badge/Python-FFE5E5?style=flat-square&logo=python&logoColor=000000)
+![HTML5](https://img.shields.io/badge/HTML5-DEDEDA?style=flat-square&logo=html5&logoColor=000000)
+![CSS3](https://img.shields.io/badge/CSS3-FAF6EA?style=flat-square&logo=css3&logoColor=000000)
 
 **Development Tools & Frameworks**
 
-![React](https://img.shields.io/badge/React-FFE5E5?style=flat-square&logo=react&logoColor=BAB7B2)
-![FastAPI](https://img.shields.io/badge/FastAPI-FAF6EA?style=flat-square&logo=fastapi&logoColor=BAB7B2)
-![Git](https://img.shields.io/badge/Git-BAB7B2?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-FFE5E5?style=flat-square&logo=github&logoColor=BAB7B2)
+![React](https://img.shields.io/badge/React-FFE5E5?style=flat-square&logo=react&logoColor=000000)
+![FastAPI](https://img.shields.io/badge/FastAPI-FAF6EA?style=flat-square&logo=fastapi&logoColor=000000)
+![Git](https://img.shields.io/badge/Git-DEDEDA?style=flat-square&logo=git&logoColor=000000)
+![GitHub](https://img.shields.io/badge/GitHub-FFE5E5?style=flat-square&logo=github&logoColor=000000)
 
 ---
 
@@ -56,9 +56,9 @@ I'm passionate about creating digital experiences by combining thoughtful design
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=maulidarsakinah&show_icons=true&hide_border=true&title_color=BAB7B2&icon_color=BAB7B2&text_color=BAB7B2&bg_color=FAF6EA&rank_icon=github" />
+<img src="https://github-readme-stats.vercel.app/api?username=maulidarsakinah&show_icons=true&hide_border=true&title_color=000000&icon_color=000000&text_color=000000&bg_color=FAF6EA&rank_icon=github" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maulidarsakinah&layout=compact&hide_border=true&title_color=BAB7B2&text_color=BAB7B2&bg_color=FFE5E5" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maulidarsakinah&layout=compact&hide_border=true&title_color=000000&text_color=000000&bg_color=FFE5E5" />
 
 </div>
 
@@ -68,9 +68,9 @@ I'm passionate about creating digital experiences by combining thoughtful design
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Visit%20My%20Profile-FFE5E5?style=for-the-badge&logo=github&logoColor=BAB7B2)](https://github.com/maulidarsakinah)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-BAB7B2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maulidarsakinah/)
-[![Email](https://img.shields.io/badge/Email-Say%20Hello-FAF6EA?style=for-the-badge&logo=gmail&logoColor=BAB7B2)](mailto:maulidarsakinah20@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Visit%20My%20Profile-FFE5E5?style=for-the-badge&logo=github&logoColor=000000)](https://github.com/maulidarsakinah)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-DEDEDA?style=for-the-badge&logo=linkedin&logoColor=000000)](https://www.linkedin.com/in/maulidarsakinah/)
+[![Email](https://img.shields.io/badge/Email-Say%20Hello-FAF6EA?style=for-the-badge&logo=gmail&logoColor=000000)](mailto:maulidarsakinah20@gmail.com)
 
 <br/>
 
