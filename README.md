@@ -17,11 +17,11 @@ Hi! I'm **Maulidar Rohmatus Sakinah**, an Information Technology student at Univ
 
 I'm passionate about creating digital experiences by combining thoughtful design and functional development. I enjoy exploring ideas, designing intuitive interfaces, and turning concepts into meaningful applications.
 
-- 🎓 Information Technology Student at Universitas Brawijaya
-- 🎨 Interested in UI/UX Design and Product Design
-- 💻 Exploring Web and Mobile Development
-- 🧩 Enjoy solving problems through design and technology
-- 🌷 Always learning, creating, and growing
+- Information Technology Student at Universitas Brawijaya
+- Interested in UI/UX Design and Product Design
+- Exploring Web and Mobile Development
+- Enjoy solving problems through design and technology
+- Always learning, creating, and growing
 
 ---
 
