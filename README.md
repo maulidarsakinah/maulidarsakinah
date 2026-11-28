@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Maulidar%20Rohmatus%20Sakinah-F7DDE3?style=for-the-badge&labelColor=F7DDE3&color=F7DDE3" />
+<img src="https://img.shields.io/badge/Maulidar%20Rohmatus%20Sakinah-F7DDE3?style=for-the-badge&labelColor=F7DDE3&color=F7DDE3&labelFontSize=32" />
 
 ### UI/UX Designer & Developer
 
@@ -10,6 +10,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-maulidarsakinah-C78FA3?style=flat-square&logo=github&logoColor=white)](https://github.com/maulidarsakinah)
 
 </div>
+
 
 ---
 
