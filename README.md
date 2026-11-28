@@ -62,16 +62,6 @@ I'm passionate about creating digital experiences by combining thoughtful design
 
 ---
 
-## ♡ Currently Growing In
-
-- Creating intuitive and user-centered interfaces
-- Improving UI/UX design skills
-- Exploring modern web development
-- Developing functional web and mobile applications
-- Writing cleaner and more maintainable code
-
----
-
 ## ♡ Let's Connect!
 
 <div align="center">
