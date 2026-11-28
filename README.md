@@ -1,4 +1,4 @@
-```html
+
 <div align="center">
 
 <img src="https://img.shields.io/badge/Maulidar%20Rohmatus%20Sakinah-F7DDE3?style=for-the-badge&labelColor=F7DDE3&color=F7DDE3&labelFontSize=100" />
@@ -77,4 +77,3 @@ I'm passionate about creating digital experiences by combining thoughtful design
 *With love, Daisy & Lily*
 
 </div>
-```
