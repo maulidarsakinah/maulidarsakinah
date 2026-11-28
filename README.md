@@ -1,13 +1,13 @@
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Maulidar%20Rohmatus%20Sakinah-F7DDE3?style=for-the-badge&labelColor=F7DDE3&color=F7DDE3&labelFontSize=100" />
+<img src="https://img.shields.io/badge/Maulidar%20Rohmatus%20Sakinah-FFE5E5?style=for-the-badge&labelColor=FFE5E5&color=FFE5E5&labelFontSize=100" />
 
 ### UI/UX Designer & Developer
 
 *Designing with creativity, developing with purpose*
 
-[![GitHub](https://img.shields.io/badge/GitHub-maulidarsakinah-C78FA3?style=flat-square&logo=github&logoColor=white)](https://github.com/maulidarsakinah)
+[![GitHub](https://img.shields.io/badge/GitHub-maulidarsakinah-FFE5E5?style=flat-square&logo=github&logoColor=8F7882)](https://github.com/maulidarsakinah)
 
 </div>
 
@@ -31,7 +31,7 @@ I'm passionate about creating digital experiences by combining thoughtful design
 
 **Design Tools**
 
-![Figma](https://img.shields.io/badge/Figma-E8B4B8?style=flat-square&logo=figma&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-FFE5E5?style=flat-square&logo=figma&logoColor=8F7882)
 ![Canva](https://img.shields.io/badge/Canva-FFE5E5?style=flat-square&logo=canva&logoColor=8F7882)
 
 **Programming Languages**
@@ -68,9 +68,9 @@ I'm passionate about creating digital experiences by combining thoughtful design
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Visit%20My%20Profile-E8B4B8?style=for-the-badge&logo=github&logoColor=white)](https://github.com/maulidarsakinah)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-C78FA3?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maulidarsakinah/)
-[![Email](https://img.shields.io/badge/Email-Say%20Hello-F2DFA7?style=for-the-badge&logo=gmail&logoColor=8F7882)](mailto:maulidarsakinah20@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Visit%20My%20Profile-FFE5E5?style=for-the-badge&logo=github&logoColor=8F7882)](https://github.com/maulidarsakinah)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-FFE5E5?style=for-the-badge&logo=linkedin&logoColor=8F7882)](https://www.linkedin.com/in/maulidarsakinah/)
+[![Email](https://img.shields.io/badge/Email-Say%20Hello-FAF6EA?style=for-the-badge&logo=gmail&logoColor=8F7882)](mailto:maulidarsakinah20@gmail.com)
 
 <br/>
 
