@@ -1,88 +1,97 @@
 
 <div align="center">
 
-# Hi, I'm Maulidar! 🌷
+<img src="https://capsule-render.vercel.app/api?type=soft&color=F8DDE5&height=150&section=header&text=Maulidar%20Rohmatus%20Sakinah&fontSize=30&fontColor=765563&animation=fadeIn&fontAlignY=50" width="100%"/>
 
-### Information Technology Student | UI/UX Designer & Developer
+### ✿ Information Technology Student
+**UI/UX Designer · Web & Mobile Developer**
 
-*Turning ideas into meaningful digital experiences.*
+*Designing experiences, building possibilities.*
+
+[![GitHub](https://img.shields.io/badge/GitHub-maulidarsakinah-BA879A?style=flat-square&logo=github&logoColor=white)](https://github.com/maulidarsakinah)
 
 </div>
 
 ---
 
-## ୨ৎ About Me
+### ♡ About Me
 
-Hi! I'm Maulidar Rohmatus Sakinah, an Information Technology student at Universitas Brawijaya.
+Hi! I'm **Maulidar Rohmatus Sakinah**, an Information Technology student at Universitas Brawijaya.
 
-I'm interested in designing intuitive user interfaces and developing functional digital applications.
+I enjoy combining creativity and technology to create meaningful digital experiences. I'm particularly interested in UI/UX Design, interface development, and application development.
 
 - 🎓 Information Technology Student at Universitas Brawijaya
-- 🎨 Interested in UI/UX Design and Product Design
+- 🎨 Interested in UI/UX and Product Design
 - 💻 Exploring Web and Mobile Development
-- 🌱 Always learning and improving my skills
-- ✨ Enjoy creating meaningful digital experiences
+- 🌷 Enjoy turning ideas into functional applications
+- ✨ Always learning something new
 
 ---
 
-## ୨ৎ Tech Stack & Tools
+### ♡ Tech Stack & Tools
+
+**Design & Creativity**
+
+![Figma](https://img.shields.io/badge/Figma-F2A6B8?style=flat-square&logo=figma&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-F2A6B8?style=flat-square&logo=canva&logoColor=white)
+
+**Programming Languages**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-E8C66A?style=flat-square&logo=javascript&logoColor=white)
+![Java](https://img.shields.io/badge/Java-E8A06A?style=flat-square&logo=openjdk&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-B69ADB?style=flat-square&logo=kotlin&logoColor=white)
+![Python](https://img.shields.io/badge/Python-8FAFCB?style=flat-square&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E89A83?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-91AFCB?style=flat-square&logo=css3&logoColor=white)
+
+**Development Tools**
+
+![Git](https://img.shields.io/badge/Git-E89A83?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-9B8995?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-91AFCB?style=flat-square&logo=visualstudiocode&logoColor=white)
+
+---
+
+### ♡ Featured Projects
+
+| Project | Description |
+|---|---|
+| **K3 Monitoring** | Occupational health and safety monitoring application |
+| **HydroTrack** | IoT-based water discharge monitoring system |
+| **MindEase** | Mental health application for students |
+| **SkincareSortingApp** | Skincare-related mobile application |
+| **GreenFresh** | Application development project |
+
+---
+
+### ♡ GitHub Overview
 
 <div align="center">
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+<img src="https://github-readme-stats.vercel.app/api?username=maulidarsakinah&show_icons=true&hide_border=true&title_color=C78FA3&icon_color=C78FA3&text_color=8B7882&bg_color=FFFFFF" width="95%"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maulidarsakinah&layout=compact&hide_border=true&title_color=C78FA3&text_color=8B7882&bg_color=FFFFFF" width="75%"/>
 
 </div>
 
 ---
 
-## ୨ৎ Featured Projects
+### ♡ Currently Growing In
 
-- **K3 Monitoring** – Occupational health and safety monitoring application.
-- **HydroTrack (PJT)** – Water discharge monitoring system.
-- **MindEase** – Mental health application focused on student well-being.
-- **SkincareSortingApp** – Skincare-related mobile application.
-- **GreenFresh** – Application project.
-
----
-
-## ୨ৎ GitHub Overview
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=maulidarsakinah&show_icons=true&theme=default&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=maulidarsakinah&layout=compact&hide_border=true)
-
-</div>
+- Improving UI/UX design and user experience
+- Exploring modern web development
+- Learning mobile application development
+- Building clean and maintainable code
+- Strengthening problem-solving skills
 
 ---
 
-## ୨ৎ Currently Growing In
-
-- Improving UI/UX design skills
-- Learning modern web development
-- Exploring mobile application development
-- Building better and more maintainable applications
-
----
-
-## ୨ৎ Connect With Me
-
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-maulidarsakinah-181717?style=for-the-badge&logo=github)](https://github.com/maulidarsakinah)
+### Thank You for Visiting! ♡
 
-</div>
+*Keep creating, keep growing.*
 
-<div align="center">
-
-*Thanks for visiting my profile! ♡*
+<img src="https://capsule-render.vercel.app/api?type=soft&color=F8DDE5&height=80&section=footer" width="100%"/>
 
 </div>
