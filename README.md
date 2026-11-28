@@ -1,17 +1,9 @@
 
 <div align="center">
 
-<table>
-<tr>
-<td align="center" bgcolor="#FAF6EA">
+<img src="https://img.shields.io/badge/Maulidar%20Rohmatus%20Sakinah-F7DDE3?style=for-the-badge&labelColor=F7DDE3&color=F7DDE3" />
 
-<h2>♡ Maulidar Rohmatus Sakinah ♡</h2>
-
-</td>
-</tr>
-</table>
-
-### ✿ UI/UX Designer & Developer ✿
+### UI/UX Designer & Developer
 
 *Designing with creativity, developing with purpose.*
 
