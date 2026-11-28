@@ -50,18 +50,6 @@ I'm passionate about creating digital experiences by combining thoughtful design
 
 ---
 
-## ♡ Featured Projects
-
-| Project | Description |
-|---|---|
-| **K3 Monitoring** | Occupational health and safety monitoring application |
-| **HydroTrack** | UI/UX design for an IoT-based water discharge monitoring system |
-| **MindEase** | Mental health application designed for students |
-| **SkincareSortingApp** | Skincare-related mobile application |
-| **GreenFresh** | Application development project |
-
----
-
 ## ♡ GitHub Overview
 
 <div align="center">
