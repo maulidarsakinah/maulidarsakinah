@@ -96,6 +96,4 @@ I'm passionate about creating digital experiences by combining thoughtful design
 
 *Creativity meets technology.*
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=F8DDE5&height=90&section=footer" width="100%"/>
-
 </div>
