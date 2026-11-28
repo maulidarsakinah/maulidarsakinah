@@ -68,9 +68,9 @@ I'm passionate about creating digital experiences by combining thoughtful design
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=maulidarsakinah&show_icons=true&hide_border=true&title_color=C78FA3&icon_color=C78FA3&text_color=8B7882&bg_color=FFFFFF&rank_icon=github" width="95%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=maulidarsakinah&show_icons=true&hide_border=true&title_color=C78FA3&icon_color=C78FA3&text_color=8B7882&bg_color=FFF9FB&rank_icon=github&card_width=350" width="45%"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maulidarsakinah&layout=compact&hide_border=true&title_color=C78FA3&text_color=8B7882&bg_color=FFFFFF" width="75%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maulidarsakinah&layout=compact&hide_border=true&title_color=C78FA3&text_color=8B7882&bg_color=FFF9FB&card_width=300" width="40%"/>
 
 </div>
 
