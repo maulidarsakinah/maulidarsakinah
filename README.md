@@ -52,15 +52,13 @@ I'm passionate about creating digital experiences by combining thoughtful design
 
 ---
 
-♡ GitHub Overview
+## ♡ GitHub Overview
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=maulidarsakinah&show_icons=true&hide_border=true&title_color=B98291&icon_color=D9A5B8&text_color=8F7882&bg_color=FFF7F8&rank_icon=github&include_all_commits=true" width="49%" />
+<img src="https://github-readme-stats.vercel.app/api?username=maulidarsakinah&show_icons=true&hide_border=true&title_color=C78FA3&icon_color=C78FA3&text_color=8B7882&bg_color=FFF9FB&rank_icon=github&card_width=500" width="50%"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maulidarsakinah&layout=donut&hide_border=true&title_color=B98291&text_color=8F7882&bg_color=FFF7F8" width="49%" />
-
-<img src="https://streak-stats.demolab.com?user=maulidarsakinah&hide_border=true&background=FFF7F8&ring=C78FA3&fire=D9A5B8&currStreakLabel=B98291&sideLabels=8F7882&currStreakNum=B98291&sideNums=B98291&dates=AA929B" width="70%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maulidarsakinah&layout=compact&hide_border=true&title_color=C78FA3&text_color=8B7882&bg_color=FFF9FB&card_width=500" width="50%"/>
 
 </div>
 
