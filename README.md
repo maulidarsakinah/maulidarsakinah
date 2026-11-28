@@ -1,8 +1,6 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=F8DDE5&height=160&section=header&text=Maulidar%20Rohmatus%20Sakinah&fontSize=28&fontColor=805D6C&animation=fadeIn&fontAlignY=50" width="100%"/>
-
 ### ✿ UI/UX Designer & Developer
 
 *Designing with creativity, developing with purpose.*
