@@ -1,12 +1,11 @@
-<div align="center">
 
-<h1>Maulidar Rohmatus Sakinah</h1>
+<div align="center">
 
 ### ✿ UI/UX Designer & Developer
 
 *Designing with creativity, developing with purpose.*
 
-[![GitHub](https://img.shields.io/badge/GitHub-maulidarsakinah-E8B4B8?style=flat-square&logo=github&logoColor=white)](https://github.com/maulidarsakinah)
+[![GitHub](https://img.shields.io/badge/GitHub-maulidarsakinah-C78FA3?style=flat-square&logo=github&logoColor=white)](https://github.com/maulidarsakinah)
 
 </div>
 
