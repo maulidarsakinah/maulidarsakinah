@@ -5,7 +5,7 @@
 
 ### UI/UX Designer & Developer
 
-*Designing with creativity, developing with purpose.*
+*Designing with creativity, developing with purpose*
 
 [![GitHub](https://img.shields.io/badge/GitHub-maulidarsakinah-C78FA3?style=flat-square&logo=github&logoColor=white)](https://github.com/maulidarsakinah)
 
