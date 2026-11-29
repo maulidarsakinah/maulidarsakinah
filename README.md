@@ -36,12 +36,12 @@ I'm passionate about creating digital experiences by combining thoughtful design
 
 **Programming Languages**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-FFE5E5?style=flat-square&logo=javascript&logoColor=000000)
+![JavaScript](https://img.shields.io/badge/JavaScript-FAF6EA?style=flat-square&logo=javascript&logoColor=000000)
 ![Java](https://img.shields.io/badge/Java-DEDEDA?style=flat-square&logo=openjdk&logoColor=000000)
-![Kotlin](https://img.shields.io/badge/Kotlin-FAF6EA?style=flat-square&logo=kotlin&logoColor=000000)
-![Python](https://img.shields.io/badge/Python-FFE5E5?style=flat-square&logo=python&logoColor=000000)
+![Kotlin](https://img.shields.io/badge/Kotlin-FFE5E5?style=flat-square&logo=kotlin&logoColor=000000)
+![Python](https://img.shields.io/badge/Python-FAF6EA?style=flat-square&logo=python&logoColor=000000)
 ![HTML5](https://img.shields.io/badge/HTML5-DEDEDA?style=flat-square&logo=html5&logoColor=000000)
-![CSS3](https://img.shields.io/badge/CSS3-FAF6EA?style=flat-square&logo=css3&logoColor=000000)
+![CSS3](https://img.shields.io/badge/CSS3-FFE5E5?style=flat-square&logo=css3&logoColor=000000)
 
 **Development Tools & Frameworks**
 
