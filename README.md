@@ -19,7 +19,7 @@
 
 ## ♡ About Me
 
-Maulidar passionate about creating digital experiences by combining thoughtful design and functional development. She enjoy exploring ideas, designing intuitive interfaces, and turning concepts into meaningful applications.
+Maulidar is passionate about creating digital experiences by combining thoughtful design and functional development. She enjoys exploring ideas, designing intuitive interfaces, and turning concepts into meaningful applications.
 
 - Information Technology Student at Universitas Brawijaya
 - Interested in UI/UX Design and Product Design
