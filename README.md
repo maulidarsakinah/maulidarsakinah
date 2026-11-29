@@ -73,7 +73,10 @@ Maulidar is passionate about creating digital experiences by combining thoughtfu
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-Visit%20My%20Profile-FFE5E5?style=for-the-badge&logo=github&logoColor=000000)](https://github.com/maulidarsakinah)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-FAF6EA?style=for-the-badge&logo=linkedin&logoColor=000000)](https://www.linkedin.com/in/maulidarsakinah/)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow%20Me-FAF6EA?style=for-the-badge&logo=instagram&logoColor=000000)](https://www.instagram.com/xo.ulid/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-DEDEDA?style=for-the-badge&logo=linkedin&logoColor=000000)](https://www.linkedin.com/in/maulidarsakinah/)
+[![Medium](https://img.shields.io/badge/Medium-Read%20My%20Articles-FFE5E5?style=for-the-badge&logo=medium&logoColor=000000)](https://medium.com/@maulidarsakinah)
+[![Figma](https://img.shields.io/badge/Figma-Explore%20My%20Designs-FAF6EA?style=for-the-badge&logo=figma&logoColor=000000)](https://www.figma.com/@maulidarsakinah)
 [![Email](https://img.shields.io/badge/Email-Say%20Hello-DEDEDA?style=for-the-badge&logo=gmail&logoColor=000000)](mailto:maulidarsakinah20@gmail.com)
 
 <br/>
