@@ -5,10 +5,11 @@
 
 ### UI/UX Designer & Developer
 
+[![Information Technology Student](https://img.shields.io/badge/Information%20Technology-Student-DEDEDA?style=flat-square&logoColor=000000)](https://www.instagram.com/xo.ulid/)
+
 *Designing with creativity, developing with purpose*
 
 [![GitHub](https://img.shields.io/badge/GitHub-maulidarsakinah-FAF6EA?style=flat-square&logo=github&logoColor=000000)](https://github.com/maulidarsakinah)
-[![Information Technology Student](https://img.shields.io/badge/Information%20Technology-Student-DEDEDA?style=flat-square&logoColor=000000)](https://www.instagram.com/xo.ulid/)
 
 </div>
 
