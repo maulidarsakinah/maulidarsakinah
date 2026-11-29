@@ -11,8 +11,6 @@
 
 *Designing with creativity, developing with purpose*
 
-[![GitHub](https://img.shields.io/badge/GitHub-maulidarsakinah-DEDEDA?style=flat-square&logo=github&logoColor=000000)](https://github.com/maulidarsakinah)
-
 </div>
 
 ---
