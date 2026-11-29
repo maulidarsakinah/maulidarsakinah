@@ -21,7 +21,7 @@
 
 Maulidar is passionate about creating digital experiences by combining thoughtful design and functional development. She enjoys exploring ideas, designing intuitive interfaces, and turning concepts into meaningful applications.
 
-- Information Technology Student at Universitas Brawijaya
+- Information Technology at Universitas Brawijaya
 - Interested in UI/UX Design and Product Design
 - Exploring Web and Mobile Development
 - Enjoy solving problems through design and technology
