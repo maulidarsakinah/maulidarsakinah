@@ -8,6 +8,7 @@
 *Designing with creativity, developing with purpose*
 
 [![GitHub](https://img.shields.io/badge/GitHub-maulidarsakinah-FAF6EA?style=flat-square&logo=github&logoColor=000000)](https://github.com/maulidarsakinah)
+![Information Technology](https://img.shields.io/badge/Information%20Technology-Student-DEDEDA?style=flat-square&logoColor=000000)
 
 </div>
 
