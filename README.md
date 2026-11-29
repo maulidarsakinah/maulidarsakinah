@@ -19,7 +19,7 @@
 
 ## ♡ About Me
 
-Hi! She is **Maulidar**, an Information Technology student at Universitas Brawijaya.
+**Maulidar** is an Information Technology student at Universitas Brawijaya.
 
 Maulidar passionate about creating digital experiences by combining thoughtful design and functional development. She enjoy exploring ideas, designing intuitive interfaces, and turning concepts into meaningful applications.
 
