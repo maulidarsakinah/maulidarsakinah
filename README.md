@@ -75,9 +75,8 @@ I'm passionate about creating digital experiences by combining thoughtful design
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-Visit%20My%20Profile-FFE5E5?style=for-the-badge&logo=github&logoColor=000000)](https://github.com/maulidarsakinah)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow%20Me-FAF6EA?style=for-the-badge&logo=instagram&logoColor=000000)](https://www.instagram.com/xo.ulid/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-DEDEDA?style=for-the-badge&logo=linkedin&logoColor=000000)](https://www.linkedin.com/in/maulidarsakinah/)
-[![Email](https://img.shields.io/badge/Email-Say%20Hello-FFE5E5?style=for-the-badge&logo=gmail&logoColor=000000)](mailto:maulidarsakinah20@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-FAF6EA?style=for-the-badge&logo=linkedin&logoColor=000000)](https://www.linkedin.com/in/maulidarsakinah/)
+[![Email](https://img.shields.io/badge/Email-Say%20Hello-DEDEDA?style=for-the-badge&logo=gmail&logoColor=000000)](mailto:maulidarsakinah20@gmail.com)
 
 <br/>
 
