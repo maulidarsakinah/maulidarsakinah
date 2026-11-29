@@ -36,19 +36,19 @@ I'm passionate about creating digital experiences by combining thoughtful design
 
 **Programming Languages**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-FAF6EA?style=flat-square&logo=javascript&logoColor=000000)
-![Java](https://img.shields.io/badge/Java-DEDEDA?style=flat-square&logo=openjdk&logoColor=000000)
-![Kotlin](https://img.shields.io/badge/Kotlin-FFE5E5?style=flat-square&logo=kotlin&logoColor=000000)
-![Python](https://img.shields.io/badge/Python-FAF6EA?style=flat-square&logo=python&logoColor=000000)
-![HTML5](https://img.shields.io/badge/HTML5-DEDEDA?style=flat-square&logo=html5&logoColor=000000)
-![CSS3](https://img.shields.io/badge/CSS3-FFE5E5?style=flat-square&logo=css3&logoColor=000000)
+![JavaScript](https://img.shields.io/badge/JavaScript-FFE5E5?style=flat-square&logo=javascript&logoColor=000000)
+![Java](https://img.shields.io/badge/Java-FAF6EA?style=flat-square&logo=openjdk&logoColor=000000)
+![Kotlin](https://img.shields.io/badge/Kotlin-DEDEDA?style=flat-square&logo=kotlin&logoColor=000000)
+![Python](https://img.shields.io/badge/Python-FFE5E5?style=flat-square&logo=python&logoColor=000000)
+![HTML5](https://img.shields.io/badge/HTML5-FAF6EA?style=flat-square&logo=html5&logoColor=000000)
+![CSS3](https://img.shields.io/badge/CSS3-DEDEDA?style=flat-square&logo=css3&logoColor=000000)
 
 **Development Tools & Frameworks**
 
-![React](https://img.shields.io/badge/React-DEDEDA?style=flat-square&logo=react&logoColor=000000)
-![FastAPI](https://img.shields.io/badge/FastAPI-FFE5E5?style=flat-square&logo=fastapi&logoColor=000000)
-![Git](https://img.shields.io/badge/Git-FAF6EA?style=flat-square&logo=git&logoColor=000000)
-![GitHub](https://img.shields.io/badge/GitHub-DEDEDA?style=flat-square&logo=github&logoColor=000000)
+![React](https://img.shields.io/badge/React-FFE5E5?style=flat-square&logo=react&logoColor=000000)
+![FastAPI](https://img.shields.io/badge/FastAPI-FAF6EA?style=flat-square&logo=fastapi&logoColor=000000)
+![Git](https://img.shields.io/badge/Git-DEDEDA?style=flat-square&logo=git&logoColor=000000)
+![GitHub](https://img.shields.io/badge/GitHub-FFE5E5?style=flat-square&logo=github&logoColor=000000)
 
 ---
 
