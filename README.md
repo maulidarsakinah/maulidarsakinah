@@ -9,7 +9,7 @@
 
 ### UI/UX Designer & Developer
 
-*Designing with creativity, developing with purpose*
+*Designing with heart, developing with purpose*
 
 </div>
 
