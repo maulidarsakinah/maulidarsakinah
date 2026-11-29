@@ -60,7 +60,7 @@ I'm passionate about creating digital experiences by combining thoughtful design
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maulidarsakinah&layout=compact&hide_border=true&title_color=000000&text_color=000000&bg_color=FAF6EA" />
 
-<img src="https://streak-stats.demolab.com?user=maulidarsakinah&hide_border=true&background=DEDEDA&ring=000000&fire=000000&currStreakLabel=000000&sideLabels=000000&currStreakNum=000000&sideNums=000000&dates=000000" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=maulidarsakinah&bg_color=DEDEDA&color=000000&line=000000&point=000000&area=true&hide_border=true" />
 
 </div>
 
