@@ -3,13 +3,15 @@
 
 <img src="https://img.shields.io/badge/Maulidar%20Rohmatus%20Sakinah-FFE5E5?style=for-the-badge&labelColor=FFE5E5&color=FFE5E5&labelFontSize=100" />
 
-### UI/UX Designer & Developer
+<br>
 
-[![Information Technology Student](https://img.shields.io/badge/Information%20Technology-Student-DEDEDA?style=flat-square&logoColor=000000)](https://www.instagram.com/xo.ulid/)
+<img src="https://img.shields.io/badge/Information%20Technology-FAF6EA?style=for-the-badge&labelColor=FAF6EA&color=FAF6EA" />
+
+### UI/UX Designer & Developer
 
 *Designing with creativity, developing with purpose*
 
-[![GitHub](https://img.shields.io/badge/GitHub-maulidarsakinah-FAF6EA?style=flat-square&logo=github&logoColor=000000)](https://github.com/maulidarsakinah)
+[![GitHub](https://img.shields.io/badge/GitHub-maulidarsakinah-DEDEDA?style=flat-square&logo=github&logoColor=000000)](https://github.com/maulidarsakinah)
 
 </div>
 
