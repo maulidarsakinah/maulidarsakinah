@@ -38,16 +38,16 @@ I'm passionate about creating digital experiences by combining thoughtful design
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-FFE5E5?style=flat-square&logo=javascript&logoColor=000000)
 ![Java](https://img.shields.io/badge/Java-FAF6EA?style=flat-square&logo=openjdk&logoColor=000000)
-![Kotlin](https://img.shields.io/badge/Kotlin-DEDEDA?style=flat-square&logo=kotlin&logoColor=000000)
+![Kotlin](https://img.shields.io/badge/Kotlin-C4C4C0?style=flat-square&logo=kotlin&logoColor=000000)
 ![Python](https://img.shields.io/badge/Python-FFE5E5?style=flat-square&logo=python&logoColor=000000)
 ![HTML5](https://img.shields.io/badge/HTML5-FAF6EA?style=flat-square&logo=html5&logoColor=000000)
-![CSS3](https://img.shields.io/badge/CSS3-DEDEDA?style=flat-square&logo=css3&logoColor=000000)
+![CSS3](https://img.shields.io/badge/CSS3-C4C4C0?style=flat-square&logo=css3&logoColor=000000)
 
 **Development Tools & Frameworks**
 
 ![React](https://img.shields.io/badge/React-FFE5E5?style=flat-square&logo=react&logoColor=000000)
 ![FastAPI](https://img.shields.io/badge/FastAPI-FAF6EA?style=flat-square&logo=fastapi&logoColor=000000)
-![Git](https://img.shields.io/badge/Git-DEDEDA?style=flat-square&logo=git&logoColor=000000)
+![Git](https://img.shields.io/badge/Git-C4C4C0?style=flat-square&logo=git&logoColor=000000)
 ![GitHub](https://img.shields.io/badge/GitHub-FFE5E5?style=flat-square&logo=github&logoColor=000000)
 
 ---
@@ -60,7 +60,7 @@ I'm passionate about creating digital experiences by combining thoughtful design
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maulidarsakinah&layout=compact&hide_border=true&title_color=000000&text_color=000000&bg_color=FAF6EA" />
 
-<img src="https://streak-stats.demolab.com?user=maulidarsakinah&theme=default&hide_border=true&background=DEDEDA&ring=000000&fire=000000&currStreakLabel=000000&sideLabels=000000&currStreakNum=000000&sideNums=000000&dates=000000" />
+<img src="https://streak-stats.demolab.com?user=maulidarsakinah&theme=default&hide_border=true&background=C4C4C0&ring=000000&fire=000000&currStreakLabel=000000&sideLabels=000000&currStreakNum=000000&sideNums=000000&dates=000000" />
 
 </div>
 
@@ -72,7 +72,7 @@ I'm passionate about creating digital experiences by combining thoughtful design
 
 [![GitHub](https://img.shields.io/badge/GitHub-Visit%20My%20Profile-FFE5E5?style=for-the-badge&logo=github&logoColor=000000)](https://github.com/maulidarsakinah)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-FAF6EA?style=for-the-badge&logo=linkedin&logoColor=000000)](https://www.linkedin.com/in/maulidarsakinah/)
-[![Email](https://img.shields.io/badge/Email-Say%20Hello-DEDEDA?style=for-the-badge&logo=gmail&logoColor=000000)](mailto:maulidarsakinah20@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Say%20Hello-C4C4C0?style=for-the-badge&logo=gmail&logoColor=000000)](mailto:maulidarsakinah20@gmail.com)
 
 <br/>
 
