@@ -56,11 +56,11 @@ I'm passionate about creating digital experiences by combining thoughtful design
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=maulidarsakinah&theme=flat&no-frame=true&no-bg=true&column=6&margin-w=10&title=MultiLanguage,Commits,Repositories,Stars,Followers,PullRequest" />
+<img src="https://github-readme-stats.vercel.app/api?username=maulidarsakinah&show_icons=true&hide_border=true&title_color=000000&icon_color=000000&text_color=000000&bg_color=FFE5E5&rank_icon=github" />
 
-<img src="https://github-readme-stats.vercel.app/api?username=maulidarsakinah&show_icons=true&hide_border=true&title_color=000000&icon_color=000000&text_color=000000&bg_color=FAF6EA&rank_icon=github" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maulidarsakinah&layout=compact&hide_border=true&title_color=000000&text_color=000000&bg_color=FAF6EA" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maulidarsakinah&layout=compact&hide_border=true&title_color=000000&text_color=000000&bg_color=DEDEDA" />
+<img src="https://streak-stats.demolab.com?user=maulidarsakinah&theme=default&hide_border=true&background=DEDEDA&ring=000000&fire=000000&currStreakLabel=000000&sideLabels=000000&currStreakNum=000000&sideNums=000000&dates=000000" />
 
 </div>
 
