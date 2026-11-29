@@ -45,10 +45,10 @@ I'm passionate about creating digital experiences by combining thoughtful design
 
 **Development Tools & Frameworks**
 
-![React](https://img.shields.io/badge/React-FFE5E5?style=flat-square&logo=react&logoColor=000000)
-![FastAPI](https://img.shields.io/badge/FastAPI-FAF6EA?style=flat-square&logo=fastapi&logoColor=000000)
-![Git](https://img.shields.io/badge/Git-DEDEDA?style=flat-square&logo=git&logoColor=000000)
-![GitHub](https://img.shields.io/badge/GitHub-FFE5E5?style=flat-square&logo=github&logoColor=000000)
+![React](https://img.shields.io/badge/React-DEDEDA?style=flat-square&logo=react&logoColor=000000)
+![FastAPI](https://img.shields.io/badge/FastAPI-FFE5E5?style=flat-square&logo=fastapi&logoColor=000000)
+![Git](https://img.shields.io/badge/Git-FAF6EA?style=flat-square&logo=git&logoColor=000000)
+![GitHub](https://img.shields.io/badge/GitHub-DEDEDA?style=flat-square&logo=github&logoColor=000000)
 
 ---
 
