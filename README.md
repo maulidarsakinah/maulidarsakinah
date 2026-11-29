@@ -19,7 +19,7 @@
 
 ## ♡ About Me
 
-Hi! I'm **Maulidar Rohmatus Sakinah**, an Information Technology student at Universitas Brawijaya.
+Hi! I'm **Maulidar**, an Information Technology student at Universitas Brawijaya.
 
 I'm passionate about creating digital experiences by combining thoughtful design and functional development. I enjoy exploring ideas, designing intuitive interfaces, and turning concepts into meaningful applications.
 
