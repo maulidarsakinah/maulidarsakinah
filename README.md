@@ -56,7 +56,9 @@ Maulidar loves bringing gentle, thoughtful design and functional development tog
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maulidarsakinah&layout=compact&hide_border=true&title_color=000000&text_color=000000&bg_color=FFE5E5" />
+<img src="https://github-readme-stats.vercel.app/api?username=maulidarsakinah&show_icons=true&hide_border=true&title_color=000000&icon_color=000000&text_color=000000&bg_color=FFE5E5&rank_icon=github" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maulidarsakinah&layout=compact&hide_border=true&title_color=000000&text_color=000000&bg_color=FAF6EA" />
 
 </div>
 
