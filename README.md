@@ -56,18 +56,11 @@ Maulidar loves bringing gentle, thoughtful design and functional development tog
 
 <div align="center">
 
-<table>
-<tr>
-<td width="50%">
-<img src="https://github-readme-stats.vercel.app/api?username=maulidarsakinah&show_icons=true&hide_border=true&title_color=000000&icon_color=000000&text_color=000000&bg_color=FFE5E5&rank_icon=github" width="100%" />
-</td>
-<td width="50%">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maulidarsakinah&layout=compact&hide_border=true&title_color=000000&text_color=000000&bg_color=FAF6EA" width="100%" />
-</td>
-</tr>
-</table>
+<img src="https://github-readme-stats.vercel.app/api?username=maulidarsakinah&show_icons=true&hide_border=true&title_color=000000&icon_color=000000&text_color=000000&bg_color=FFE5E5&rank_icon=github" />
 
-<img src="https://streak-stats.demolab.com?user=maulidarsakinah&theme=default&hide_border=true&background=DEDEDA&ring=000000&fire=000000&currStreakLabel=000000&sideLabels=000000&currStreakNum=000000&sideNums=000000&dates=000000" width="70%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=maulidarsakinah&layout=compact&hide_border=true&title_color=000000&text_color=000000&bg_color=FAF6EA" />
+
+<img src="https://streak-stats.demolab.com?user=maulidarsakinah&theme=default&hide_border=true&background=DEDEDA&ring=000000&fire=000000&currStreakLabel=000000&sideLabels=000000&currStreakNum=000000&sideNums=000000&dates=000000" />
 
 </div>
 
